@@ -1,0 +1,7 @@
+{
+  "user_question": "上周各门店取消率是多少？",
+  "primary_domain": "orders",
+  "metric_candidates": ["取消率"],
+  "dimensions": ["门店"],
+  "top_k": 3
+}

@@ -1,0 +1,7 @@
+{
+  "user_question": "最近30天各门店订单量趋势怎么样？",
+  "conversation_context": "用户关注门店经营情况",
+  "user_defaults": {
+    "default_timezone": "Asia/Shanghai"
+  }
+}

@@ -1,0 +1,3 @@
+{"type":"memory.recall.recorded","timestamp":"2026-04-17T08:34:21.639Z","query":"MEMORY.md 文件 在哪 memory.md workspace 没找到 记忆文件位置","resultCount":1,"results":[{"path":"memory/2026-03-31.md","startLine":1,"endLine":7,"score":0.7506664631307488}]}
+{"type":"memory.recall.recorded","timestamp":"2026-04-18T10:43:21.623Z","query":"近7天 订单数 指标定义 订单","resultCount":1,"results":[{"path":"memory/2026-03-31.md","startLine":1,"endLine":7,"score":1}]}
+{"type":"memory.recall.recorded","timestamp":"2026-04-18T11:18:01.211Z","query":"Kevin Kang preferences language default Chinese greeting style prior work","resultCount":1,"results":[{"path":"memory/2026-03-31.md","startLine":1,"endLine":7,"score":1}]}

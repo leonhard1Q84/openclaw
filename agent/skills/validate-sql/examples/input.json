@@ -1,0 +1,12 @@
+{
+  "sql": "SELECT s.name, COUNT(DISTINCT o.order_id) AS order_count FROM rental_order o JOIN rental_store s ON o.store_id = s.id WHERE o.create_time >= CURRENT_DATE - INTERVAL 30 DAY GROUP BY s.name",
+  "datasource": "ixtech_rental",
+  "metadata_context": {
+    "tables": ["rental_order", "rental_store"]
+  },
+  "resolved_context": {
+    "primary_domain": "orders",
+    "metric_candidates": ["订单量"]
+  },
+  "execution_mode": "dry_run"
+}

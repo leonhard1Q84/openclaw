@@ -1,0 +1,13 @@
+{
+  "is_valid": true,
+  "validation_level": "warn",
+  "issues": [
+    "query does not explicitly filter deleted/active flags",
+    "time field is explicit but metric denominator assumptions should be checked"
+  ],
+  "suggested_fixes": [
+    "consider adding active=1 and deleted=0",
+    "consider dry_run before execute"
+  ],
+  "recommended_mode": "dry_run"
+}

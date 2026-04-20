@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "updatedAt": "2026-04-18T11:18:01.211Z",
+  "entries": {
+    "memory:memory/2026-03-31.md:1:7": {
+      "key": "memory:memory/2026-03-31.md:1:7",
+      "path": "memory/2026-03-31.md",
+      "startLine": 1,
+      "endLine": 7,
+      "source": "memory",
+      "snippet": "# 2026-03-31 - Kevin 在 DM 中多次询问“问数知识库”的构建是否完成/是否补完整；当前本地 memory、workspace 和历史会话中未找到可验证的“已完成”证据。 - Kevin 补充了 5 张与订单履约相关的表结构：`rental_order_charge`、`rental_order_checkin`、`rental_order_checkout`、`platform_order_customer`、`platform_order_cancel`。判断知识库完整度明显提升，但若要支撑完整问数/SQL/业务问答，仍需主订单核心表（如 `rental_order`、`platform_order`）、门店/车型等维度表、表关系说明和业务口径。 - Kevin 特别提醒：风险判断/知识库口径不能只考虑取车时间，也要考虑下单时间。后续设计规则时应采用“双时间轴”（下单时间 + 取车时间），避免只按 pickup_time 排优先级。 - Kevin 想整理“30号那 8 单”，目标字段包括：渠道订单号、渠道名称、下单时间、取车时间、还车时间、取车门店、还车门店、预订车型。当前还缺少 3 月 30 日那 8 单的实际查询结果/导出数据，以及 `rental_order` / `platform_order` / 门店 / 车型等主表结构，暂无法直接列出真实 8 单。",
+      "recallCount": 3,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 2.7506664631307487,
+      "maxScore": 1,
+      "firstRecalledAt": "2026-04-17T08:34:21.639Z",
+      "lastRecalledAt": "2026-04-18T11:18:01.211Z",
+      "queryHashes": [
+        "af586213952b",
+        "b7a8f9118df3",
+        "165e89695690"
+      ],
+      "recallDays": [
+        "2026-04-17",
+        "2026-04-18"
+      ],
+      "conceptTags": [
+        "的构建是否完成/是否补完整",
+        "rental-order-charge",
+        "rental-order-checkin",
+        "rental-order-checkout",
+        "platform-order-customer",
+        "platform-order-cancel",
+        "但若要支撑完整问数/sql/业务问答",
+        "rental-order"
+      ]
+    }
+  }
+}

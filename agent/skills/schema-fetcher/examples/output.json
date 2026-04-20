@@ -1,0 +1,31 @@
+{
+  "datasource": "ixtech_rental",
+  "tables": [
+    {
+      "table_name": "rental_order",
+      "summary": "租车订单主表",
+      "primary_key": ["id"],
+      "columns": [
+        {"name": "order_id", "type": "bigint unsigned"},
+        {"name": "store_id", "type": "bigint unsigned"},
+        {"name": "status", "type": "tinyint"},
+        {"name": "create_time", "type": "datetime"}
+      ],
+      "join_hints": ["store_id -> rental_store.id"],
+      "enum_hints": ["status: -1/0/1/2/3/4"]
+    },
+    {
+      "table_name": "rental_store",
+      "summary": "门店维表",
+      "primary_key": ["id"],
+      "columns": [
+        {"name": "id", "type": "bigint unsigned"},
+        {"name": "name", "type": "varchar"},
+        {"name": "status", "type": "tinyint"}
+      ],
+      "join_hints": [],
+      "enum_hints": []
+    }
+  ],
+  "warnings": []
+}

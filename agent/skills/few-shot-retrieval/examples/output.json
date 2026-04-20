@@ -1,0 +1,15 @@
+{
+  "matches": [
+    {
+      "example_id": "orders.cancel_rate.by_store",
+      "similarity_reason": "same metric and same dimension",
+      "question": "上周各门店的取消率是多少？",
+      "reference_sql": "SELECT ...",
+      "notes": [
+        "uses rental_order + rental_store",
+        "denominator is create_time-based total orders"
+      ]
+    }
+  ],
+  "warnings": []
+}

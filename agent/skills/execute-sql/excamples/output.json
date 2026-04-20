@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "mode": "execute",
+  "rows": [
+    {"order_count": 1280}
+  ],
+  "row_count": 1,
+  "columns": ["order_count"],
+  "stats": {
+    "elapsed_ms": 162
+  },
+  "error": null
+}

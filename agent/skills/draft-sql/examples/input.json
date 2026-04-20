@@ -1,0 +1,20 @@
+{
+  "resolved_context": {
+    "primary_domain": "orders",
+    "metric_candidates": ["订单量"],
+    "dimensions": ["门店"],
+    "time_range": "最近30天",
+    "time_grain": "day"
+  },
+  "metric_definition": {
+    "name": "订单量",
+    "sql_logic": "COUNT(DISTINCT order_id)",
+    "default_time_field": "create_time"
+  },
+  "metadata_context": {
+    "tables": ["rental_order", "rental_store"],
+    "join_hints": ["rental_order.store_id = rental_store.id"]
+  },
+  "few_shot_matches": [],
+  "datasource": "ixtech_rental"
+}

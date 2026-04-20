@@ -1,0 +1,110 @@
+{
+  "dataset": "ixtech_rental",
+  "version": "starter-draft",
+  "notes": "基于当前已提供的核心 DDL 构建的领域词典草稿，后续应持续扩充。",
+  "entity_synonyms": {
+    "订单": ["租车订单", "order", "rental order"],
+    "门店": ["店", "站点", "store", "rental_store"],
+    "商品": ["产品", "可售商品", "product", "rental_product"],
+    "供应商": ["vendor"],
+    "合作伙伴": ["partner"],
+    "取车门店": ["pickup store", "pickup location"],
+    "还车门店": ["dropoff store", "dropoff location"]
+  },
+  "metric_synonyms": {
+    "订单量": ["订单数", "单量", "order_count"],
+    "已确认订单量": ["确认订单量", "confirmed_order_count"],
+    "取消订单量": ["取消单量", "canceled_order_count"],
+    "取消率": ["撤单率", "cancel_rate"],
+    "完成订单量": ["完成单量", "completed_order_count"],
+    "急单量": ["紧急订单量", "urgent_order_count"],
+    "立即确认订单占比": ["即时确认率", "instant_confirm_rate"],
+    "门店上线数": ["已上线门店数", "在线门店数"],
+    "上架商品数": ["可售商品数", "listed_product_count"],
+    "营收": ["收入", "revenue"],
+    "GMV": ["成交额", "gross merchandise value"]
+  },
+  "dimension_mappings": {
+    "门店": {
+      "table": "rental_store",
+      "fields": ["id", "name", "code", "status", "city_id", "country_id"]
+    },
+    "订单状态": {
+      "table": "rental_order",
+      "field": "status"
+    },
+    "订单创建方式": {
+      "table": "rental_order",
+      "field": "create_type"
+    },
+    "订单履约类型": {
+      "table": "rental_order",
+      "field": "order_type"
+    },
+    "SIPP": {
+      "table": "rental_product",
+      "field": "sipp_code"
+    }
+  },
+  "enum_mappings": {
+    "rental_order.status": {
+      "-1": "已取消",
+      "0": "待确认",
+      "1": "已确认",
+      "2": "已取车",
+      "3": "已还车",
+      "4": "已完成"
+    },
+    "rental_order.order_type": {
+      "1": "普通订单",
+      "2": "online checkin",
+      "3": "自主取还"
+    },
+    "rental_order.create_type": {
+      "1": "到店订单",
+      "2": "API创建",
+      "3": "手动导入",
+      "4": "线下外部渠道订单"
+    },
+    "rental_order.urgent": {
+      "0": "否",
+      "1": "是"
+    },
+    "rental_product.status": {
+      "0": "下架",
+      "1": "上架"
+    },
+    "rental_store.store_type": {
+      "0": "门店",
+      "1": "服务点"
+    },
+    "rental_store.site_type": {
+      "1": "机场店",
+      "2": "市中心点",
+      "3": "火车站店"
+    },
+    "rental_store.status": {
+      "0": "待上线",
+      "1": "已上线",
+      "2": "禁用"
+    }
+  },
+  "ambiguities": [
+    {
+      "term": "营收",
+      "reason": "当前只看到 prepaid_amount 和 pay_on_arrival_amount，无法直接确定是否等于营收口径。"
+    },
+    {
+      "term": "GMV",
+      "reason": "需确认是否按订单金额、履约金额、结算金额或换算后金额定义。"
+    },
+    {
+      "term": "门店订单",
+      "reason": "可能指 store_id、pickup_location_id 或 dropoff_location_id 所关联的门店。"
+    },
+    {
+      "term": "完成时间",
+      "reason": "当前 DDL 有完成状态，但没有明确完成时间字段。"
+    }
+  ]
+}

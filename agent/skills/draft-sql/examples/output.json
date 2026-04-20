@@ -1,0 +1,12 @@
+{
+  "sql": "SELECT DATE(o.create_time) AS dt, s.name AS store_name, COUNT(DISTINCT o.order_id) AS order_count FROM rental_order o JOIN rental_store s ON o.store_id = s.id WHERE o.deleted = b'0' AND o.active = b'1' AND o.create_time >= CURRENT_DATE - INTERVAL 30 DAY GROUP BY DATE(o.create_time), s.name ORDER BY dt, store_name",
+  "used_tables": ["rental_order", "rental_store"],
+  "used_views": [],
+  "assumptions": [
+    "订单量按 create_time 统计",
+    "门店按 rental_order.store_id 归属",
+    "有效数据过滤为 active=1 且 deleted=0"
+  ],
+  "metric_basis": "orders.order_count",
+  "needs_validation": true
+}

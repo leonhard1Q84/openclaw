@@ -1,0 +1,7 @@
+{
+  "datasource": "ixtech_rental",
+  "sql": "SELECT COUNT(DISTINCT order_id) AS order_count FROM rental_order WHERE deleted = b'0' AND active = b'1' AND create_time >= CURRENT_DATE - INTERVAL 30 DAY",
+  "mode": "execute",
+  "limit": 500,
+  "timeout_seconds": 30
+}

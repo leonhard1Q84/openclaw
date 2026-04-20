@@ -1,0 +1,17 @@
+[core]
+        repositoryformatversion = 0
+        filemode = true
+        bare = false
+        logallrefupdates = true
+[user]
+        name = Kevin Kang [7495943045483577348]
+        email = kevin.kang@ixtechglobal.com
+[fetch]
+    parallel = 0
+[submodule]
+    fetchJobs = 1
+[url "https://github.com/"]
+        insteadOf = git@github.com:
+        insteadOf = ssh://git@github.com/
+        insteadOf = git+ssh://git@github.com/
+        insteadOf = https://git@github.com/

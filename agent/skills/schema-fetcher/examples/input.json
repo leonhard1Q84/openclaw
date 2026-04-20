@@ -1,0 +1,7 @@
+{
+  "datasource": "ixtech_rental",
+  "table_names": ["rental_order", "rental_store"],
+  "include_ddl": false,
+  "include_samples": false,
+  "fields_of_interest": ["store_id", "status", "create_time"]
+}
